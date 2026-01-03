@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imran Khan - Complete Biography</title>
+    <style>
+        /* Global Styles */
+        :root {
+            --primary-color: #4CAF50;
+            --secondary-color: #0b81a5;
+            --accent-color: #36d49f;
+            --background-color: #3452ac;
+            --text-color: #333;
+            --light-bg: #e8f4e8;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f5f5f5;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: var(--background-color);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            margin-left: 10px;
+        }
+        
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid white;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav ul li a:hover, nav ul li a.active {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Main Content */
+        main {
+            padding: 2rem 0;
+        }
+        
+        .section {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            display: none;
+        }
+        
+        .section.active {
+            display: block;
+            animation: fadeIn 0.8s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .section h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        
+        /* Home Section */
+        .intro-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .intro-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .intro-image {
+            flex: 1;
+            min-width: 300px;
+            text-align: center;
+        }
+        
+        .intro-image img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Table Styles */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            padding: 12px;
+            text-align: center;
+        }
+        
+        td {
+            padding: 10px;
+            text-align: left;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        /* List Styles */
+        .career-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        
+        .career-list li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #ddd;
+            font-size: 1.1rem;
+        }
+        
+        .career-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .career-list li strong {
+            color: var(--primary-color);
+        }
+        
+        /* Quote Section */
+        .quote-container {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: var(--light-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 2rem 0;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .quote-text {
+            flex: 1;
+            min-width: 250px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .quote-text h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .quote-text p {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #555;
+        }
+        
+        .quote-images {
+            flex: 2;
+            min-width: 300px;
+            background-color: var(--background-color);
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+            height: 300px;
+        }
+        
+        .image-slider {
+            display: flex;
+            animation: slide 15s linear infinite;
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+        }
+        
+        .image-slider img {
+            width: 200px;
+            height: 250px;
+            margin: 0 15px;
+            object-fit: cover;
+            border-radius: 4px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        /* Login Form Styles */
+        .login-container {
+            background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+        
+        .form-container {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: rgb(24, 113, 65);
+            border-radius: 10px;
+            width: 100%;
+            max-width: 900px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: slideIn 1s ease;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .form-content {
+            flex: 1;
+            min-width: 300px;
+            padding: 2rem;
+            color: white;
+        }
+        
+        .form-content h1 {
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+        
+        .form-content input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #432d1f;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .form-content input[type="submit"] {
+            background-color: #a935b3;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        .form-content input[type="submit"]:hover {
+            background-color: #513e1c;
+        }
+        
+        .form-image {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+        }
+        
+        .form-image img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 50%;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Social Links */
+        .social-links {
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ddd;
+        }
+        
+        .social-links p {
+            margin: 0.5rem 0;
+        }
+        
+        .social-links a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Career Cards */
+        .career-cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+        
+        .career-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        
+        .career-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .card-content {
+            padding: 1.5rem;
+        }
+        
+        .card-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .card-button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            text-align: center;
+            text-decoration: none;
+        }
+        
+        .card-button:hover {
+            background-color: var(--primary-color);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--background-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0.5rem;
+            }
+            
+            .intro-container {
+                flex-direction: column;
+            }
+            
+            .quote-container {
+                flex-direction: column;
+            }
+            
+            .form-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Imran_Khan%2C_2012.jpg/220px-Imran_Khan%2C_2012.jpg" alt="Imran Khan" class="logo-img">
+                    <h1>Imran Khan</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-section="education">Education</a></li>
+                        <li><a href="#" class="nav-link" data-section="cricket">Cricket</a></li>
+                        <li><a href="#" class="nav-link" data-section="politics">Politics</a></li>
+                        <li><a href="#" class="nav-link" data-section="login">Login</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <h2>Welcome to Imran Khan's Profile</h2>
+            
+            <div class="intro-container">
+                <div class="intro-text">
+                    <p><i>
+                        Imran Ahmed Khan Niazi is a Pakistani politician, former cricketer, and philanthropist who served as 
+                        the 22nd Prime Minister of Pakistan from 2018 to 2022. Born on October 5, 1952, in Lahore, he studied 
+                        at Aitchison College and later earned a degree from Oxford University. He gained global recognition as 
+                        a cricketer, captaining Pakistan to its first Cricket World Cup victory in 1992 before retiring from the 
+                        sport. After cricket, he focused on philanthropy, establishing the Shaukat Khanum Memorial Cancer Hospital
+                         and Namal University to support healthcare and education. In 1996, he founded the Pakistan Tehreek-e-Insaf (PTI) party, 
+                         advocating for justice and anti-corruption reforms. After years of political struggle, he led PTI to victory in the 2018
+                          general elections, becoming Prime Minister. His tenure focused on economic reforms, social welfare programs, and
+                           independent foreign policies but faced challenges like inflation and political opposition. In April 2022, he was
+                            removed through a no-confidence vote but continued to be a major political figure. Khan remains influential, rallying
+                             for early elections and institutional reforms despite legal and political challenges. His charisma and populist appeal
+                              keep him at the center of Pakistan’s political landscape. Despite facing legal and political
+                                    hurdles, he remains a highly influential leader with a strong support base.
+                    </i></p>
+                </div>
+                <div class="intro-image">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Imran_Khan%2C_2012.jpg/800px-Imran_Khan%2C_2012.jpg" alt="Imran Khan">
+                </div>
+            </div>
+            
+            <h3 style="margin-top: 2rem; color: var(--primary-color);">Explore His Journey</h3>
+            <div class="career-cards">
+                <div class="career-card" data-section="education">
+                    <div class="card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Balliol_College%2C_Oxford_%281%29.jpg/800px-Balliol_College%2C_Oxford_%281%29.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Educational Career</h3>
+                        <p>From Aitchison College to Oxford University, explore Imran Khan's educational journey.</p>
+                        <a href="#" class="card-button nav-link" data-section="education">Explore</a>
+                    </div>
+                </div>
+                
+                <div class="career-card" data-section="cricket">
+                    <div class="card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Imran_Khan_1992.jpg/800px-Imran_Khan_1992.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Cricket Career</h3>
+                        <p>From debut in 1971 to World Cup victory in 1992, follow his legendary cricket career.</p>
+                        <a href="#" class="card-button nav-link" data-section="cricket">Explore</a>
+                    </div>
+                </div>
+                
+                <div class="career-card" data-section="politics">
+                    <div class="card-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Imran_Khan_UNGA_2019_%28cropped%29.jpg/800px-Imran_Khan_UNGA_2019_%28cropped%29.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Political Career</h3>
+                        <p>From founding PTI in 1996 to becoming Prime Minister, trace his political journey.</p>
+                        <a href="#" class="card-button nav-link" data-section="politics">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <h2>Imran Khan's Educational Career</h2>
+            
+            <table>
+                <tr>
+                    <th>Year</th>
+                    <th>Institution</th>
+                    <th>Qualification</th>
+                </tr>
+                <tr>
+                    <td>1954 - 1969</td>
+                    <td>Aitchison College, Lahore</td>
+                    <td>Early Education</td>
+                </tr>
+                <tr>
+                    <td>1975</td>
+                    <td>Royal Grammar School, Worcester</td>
+                    <td>O-Levels</td>
+                </tr>
+                <tr>
+                    <td>1976-1977</td>
+                    <td>College of St. Mary's, UK</td>
+                    <td>A-Levels</td>
+                </tr>
+                <tr>
+                    <td>1977-1982</td>
+                    <td>Balliol College, University of Oxford</td>
+                    <td>Bachelor's Degree in Philosophy, Politics, and Economics (PPE)</td>
+                </tr>
+            </table>
+            
+            <h3>Imran Khan's Educational Journey:</h3>
+            <ul class="career-list">
+                <li>Imran Khan attended Aitchison College in Lahore, Pakistan, for his early education. It is one of the most prestigious schools in the country.</li>
+                <li>Imran Khan completed his O-Levels at Royal Grammar School, Worcester in 1975.</li>
+                <li>He went on to study A-Levels
